@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data (Ne pas uploader les gros CSV)
+*.csv
+
+# Docker
+.docker/

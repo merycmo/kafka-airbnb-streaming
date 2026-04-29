@@ -1,0 +1,8 @@
+
+python-dotenv
+schedule
+confluent-kafka
+requests
+pandas
+psycopg2-binary
+sqlalchemy
